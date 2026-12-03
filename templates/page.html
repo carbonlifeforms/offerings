@@ -1,0 +1,6 @@
+<article class="piece">
+  {{ with .Item.band }}<p class="section">{{ . }}</p>{{ end }}
+  <h1>{{ .Item.title }}</h1>
+  {{ with .Item.price }}<p class="price">{{ . }}</p>{{ end }}
+  {{ with .Item.note }}<div class="prose"><p>{{ . }}</p></div>{{ end }}
+</article>

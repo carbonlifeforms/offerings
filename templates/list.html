@@ -1,0 +1,13 @@
+<section class="index offerings">
+  <h1>Offerings</h1>
+  <ol>
+    {{ range .Items }}
+    <li>
+      {{ with .band }}<span class="group">{{ . }}</span>{{ end }}
+      <a href="{{ .url }}"><span class="title">{{ .title }}</span></a>
+      {{ with .price }}<span class="price">{{ . }}</span>{{ end }}
+      {{ with .note }}<p>{{ . }}</p>{{ end }}
+    </li>
+    {{ end }}
+  </ol>
+</section>
